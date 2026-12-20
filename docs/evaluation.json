@@ -1,0 +1,662 @@
+{
+  "documents": {
+    "calibration": {
+      "files": 120,
+      "type_matches": 120,
+      "type_review": 0
+    },
+    "dev": {
+      "files": 360,
+      "type_matches": 360,
+      "type_review": 0
+    },
+    "test": {
+      "files": 240,
+      "type_matches": 240,
+      "type_review": 0
+    }
+  },
+  "failed_targets": [],
+  "fields": {
+    "calibration": {
+      "aadhaar": {
+        "accuracy": 1.0,
+        "exact": 40,
+        "extracted": 40,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 2,
+        "review_rate": 0.05,
+        "support": 40
+      },
+      "account_number": {
+        "accuracy": 1.0,
+        "exact": 60,
+        "extracted": 60,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 60
+      },
+      "address": {
+        "accuracy": 1.0,
+        "exact": 80,
+        "extracted": 80,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 80
+      },
+      "email": {
+        "accuracy": 1.0,
+        "exact": 40,
+        "extracted": 40,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 20,
+        "review_rate": 0.5,
+        "support": 40
+      },
+      "full_name": {
+        "accuracy": 1.0,
+        "exact": 110,
+        "extracted": 110,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 110
+      },
+      "ifsc": {
+        "accuracy": 0.9833333333333333,
+        "exact": 59,
+        "extracted": 60,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 48,
+        "review_rate": 0.8,
+        "support": 60
+      },
+      "interest_rate": {
+        "accuracy": 1.0,
+        "exact": 10,
+        "extracted": 10,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 10
+      },
+      "loan_id": {
+        "accuracy": 0.92,
+        "exact": 46,
+        "extracted": 50,
+        "false_positives": 0,
+        "incorrect_auto": 4,
+        "missed": 0,
+        "pending": 9,
+        "review_rate": 0.18,
+        "support": 50
+      },
+      "pan": {
+        "accuracy": 1.0,
+        "exact": 40,
+        "extracted": 40,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 2,
+        "review_rate": 0.05,
+        "support": 40
+      },
+      "phone": {
+        "accuracy": 1.0,
+        "exact": 40,
+        "extracted": 40,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 40
+      },
+      "product_type": {
+        "accuracy": 1.0,
+        "exact": 50,
+        "extracted": 50,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 50
+      },
+      "requested_amount": {
+        "accuracy": 1.0,
+        "exact": 40,
+        "extracted": 40,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 40
+      },
+      "sanction_date": {
+        "accuracy": 1.0,
+        "exact": 10,
+        "extracted": 10,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 10
+      },
+      "sanctioned_amount": {
+        "accuracy": 1.0,
+        "exact": 10,
+        "extracted": 10,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 10
+      },
+      "statement_amount": {
+        "accuracy": 1.0,
+        "exact": 20,
+        "extracted": 20,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 20
+      },
+      "statement_date": {
+        "accuracy": 1.0,
+        "exact": 20,
+        "extracted": 20,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 20
+      },
+      "status": {
+        "accuracy": 1.0,
+        "exact": 10,
+        "extracted": 10,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 10
+      },
+      "tenure_months": {
+        "accuracy": 1.0,
+        "exact": 50,
+        "extracted": 50,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 50
+      },
+      "upi_id": {
+        "accuracy": 1.0,
+        "exact": 56,
+        "extracted": 56,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 3,
+        "review_rate": 0.05357142857142857,
+        "support": 56
+      }
+    },
+    "dev": {
+      "aadhaar": {
+        "accuracy": 1.0,
+        "exact": 120,
+        "extracted": 120,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 6,
+        "review_rate": 0.05,
+        "support": 120
+      },
+      "account_number": {
+        "accuracy": 1.0,
+        "exact": 180,
+        "extracted": 180,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 180
+      },
+      "address": {
+        "accuracy": 1.0,
+        "exact": 240,
+        "extracted": 240,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 240
+      },
+      "email": {
+        "accuracy": 1.0,
+        "exact": 120,
+        "extracted": 120,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 48,
+        "review_rate": 0.4,
+        "support": 120
+      },
+      "full_name": {
+        "accuracy": 1.0,
+        "exact": 330,
+        "extracted": 330,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 330
+      },
+      "ifsc": {
+        "accuracy": 0.9944444444444445,
+        "exact": 179,
+        "extracted": 180,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 146,
+        "review_rate": 0.8111111111111111,
+        "support": 180
+      },
+      "interest_rate": {
+        "accuracy": 1.0,
+        "exact": 30,
+        "extracted": 30,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 30
+      },
+      "loan_id": {
+        "accuracy": 0.96,
+        "exact": 144,
+        "extracted": 150,
+        "false_positives": 0,
+        "incorrect_auto": 5,
+        "missed": 0,
+        "pending": 23,
+        "review_rate": 0.15333333333333332,
+        "support": 150
+      },
+      "pan": {
+        "accuracy": 1.0,
+        "exact": 120,
+        "extracted": 120,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 3,
+        "review_rate": 0.025,
+        "support": 120
+      },
+      "phone": {
+        "accuracy": 1.0,
+        "exact": 120,
+        "extracted": 120,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 120
+      },
+      "product_type": {
+        "accuracy": 1.0,
+        "exact": 150,
+        "extracted": 150,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 150
+      },
+      "requested_amount": {
+        "accuracy": 1.0,
+        "exact": 120,
+        "extracted": 120,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 120
+      },
+      "sanction_date": {
+        "accuracy": 1.0,
+        "exact": 30,
+        "extracted": 30,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 30
+      },
+      "sanctioned_amount": {
+        "accuracy": 1.0,
+        "exact": 30,
+        "extracted": 30,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 30
+      },
+      "statement_amount": {
+        "accuracy": 1.0,
+        "exact": 60,
+        "extracted": 60,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 60
+      },
+      "statement_date": {
+        "accuracy": 1.0,
+        "exact": 60,
+        "extracted": 60,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 60
+      },
+      "status": {
+        "accuracy": 1.0,
+        "exact": 30,
+        "extracted": 30,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 30
+      },
+      "tenure_months": {
+        "accuracy": 1.0,
+        "exact": 150,
+        "extracted": 150,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 150
+      },
+      "upi_id": {
+        "accuracy": 1.0,
+        "exact": 168,
+        "extracted": 168,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 17,
+        "review_rate": 0.10119047619047619,
+        "support": 168
+      }
+    },
+    "test": {
+      "aadhaar": {
+        "accuracy": 1.0,
+        "exact": 80,
+        "extracted": 80,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 4,
+        "review_rate": 0.05,
+        "support": 80
+      },
+      "account_number": {
+        "accuracy": 1.0,
+        "exact": 120,
+        "extracted": 120,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 120
+      },
+      "address": {
+        "accuracy": 1.0,
+        "exact": 160,
+        "extracted": 160,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 160
+      },
+      "email": {
+        "accuracy": 1.0,
+        "exact": 80,
+        "extracted": 80,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 22,
+        "review_rate": 0.275,
+        "support": 80
+      },
+      "full_name": {
+        "accuracy": 1.0,
+        "exact": 220,
+        "extracted": 220,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 220
+      },
+      "ifsc": {
+        "accuracy": 1.0,
+        "exact": 120,
+        "extracted": 120,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 96,
+        "review_rate": 0.8,
+        "support": 120
+      },
+      "interest_rate": {
+        "accuracy": 1.0,
+        "exact": 20,
+        "extracted": 20,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 20
+      },
+      "loan_id": {
+        "accuracy": 0.97,
+        "exact": 97,
+        "extracted": 100,
+        "false_positives": 0,
+        "incorrect_auto": 3,
+        "missed": 0,
+        "pending": 5,
+        "review_rate": 0.05,
+        "support": 100
+      },
+      "pan": {
+        "accuracy": 1.0,
+        "exact": 80,
+        "extracted": 80,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 2,
+        "review_rate": 0.025,
+        "support": 80
+      },
+      "phone": {
+        "accuracy": 1.0,
+        "exact": 80,
+        "extracted": 80,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 80
+      },
+      "product_type": {
+        "accuracy": 1.0,
+        "exact": 100,
+        "extracted": 100,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 100
+      },
+      "requested_amount": {
+        "accuracy": 1.0,
+        "exact": 80,
+        "extracted": 80,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 80
+      },
+      "sanction_date": {
+        "accuracy": 1.0,
+        "exact": 20,
+        "extracted": 20,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 20
+      },
+      "sanctioned_amount": {
+        "accuracy": 1.0,
+        "exact": 20,
+        "extracted": 20,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 20
+      },
+      "statement_amount": {
+        "accuracy": 1.0,
+        "exact": 40,
+        "extracted": 40,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 40
+      },
+      "statement_date": {
+        "accuracy": 1.0,
+        "exact": 40,
+        "extracted": 40,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 40
+      },
+      "status": {
+        "accuracy": 1.0,
+        "exact": 20,
+        "extracted": 20,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 20
+      },
+      "tenure_months": {
+        "accuracy": 1.0,
+        "exact": 100,
+        "extracted": 100,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 0,
+        "review_rate": 0.0,
+        "support": 100
+      },
+      "upi_id": {
+        "accuracy": 1.0,
+        "exact": 112,
+        "extracted": 112,
+        "false_positives": 0,
+        "incorrect_auto": 0,
+        "missed": 0,
+        "pending": 9,
+        "review_rate": 0.08035714285714286,
+        "support": 112
+      }
+    }
+  },
+  "load": {
+    "attempts": 100,
+    "errors": 0,
+    "p95_seconds": 0.025295186999983343,
+    "rate_per_second": 10,
+    "concurrent_uploads": 5
+  }
+}

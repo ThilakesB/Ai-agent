@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+httpx
+pytest
+python-multipart
+pymupdf
+pillow
+cryptography
+PyJWT
+authlib
+itsdangerous
+psycopg[binary]
+pgserver
+reportlab
